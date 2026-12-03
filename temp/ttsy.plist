@@ -1,70 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-<dict>
-	<key>bookSourceName</key>
-	<string>69书吧</string>
-	<key>bookSourceUrl</key>
-	<string>https://www.69shuba.com</string>
-	<key>bookSourceGroup</key>
-	<string>精品书源</string>
-	<key>enable</key>
-	<true/>
-	<key>httpUserAgent</key>
-	<string>Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1</string>
-	<key>searchUrl</key>
-	<string>https://www.69shuba.com/modules/article/search.php,{"method":"POST","body":"searchkey={{key}}&amp;searchtype=all","charset":"gbk"}</string>
-	<key>ruleSearch</key>
+<array>
 	<dict>
-		<key>bookList</key>
+		<key>sourceName</key>
+		<string>69书吧</string>
+		<key>sourceUrl</key>
+		<string>https://www.69shuba.com</string>
+		<key>sourceType</key>
+		<string>text</string>
+		<key>enable</key>
+		<true/>
+		<key>userAgent</key>
+		<string>Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1</string>
+		<key>searchUrl</key>
+		<string>https://www.69shuba.com/modules/article/search.php</string>
+		<key>searchMethod</key>
+		<string>POST</string>
+		<key>searchBody</key>
+		<string>searchkey=%@&amp;searchtype=all</string>
+		<key>encoding</key>
+		<string>GBK</string>
+		<key>ruleSearchList</key>
 		<string>//div[@class='newbox']/ul/li</string>
-		<key>name</key>
+		<key>ruleSearchName</key>
 		<string>//h3/a[1]/text()</string>
-		<key>author</key>
+		<key>ruleSearchAuthor</key>
 		<string>//div[@class='labelbox']/label[1]/text()</string>
-		<key>kind</key>
-		<string>//div[@class='labelbox']/label[2]/text()</string>
-		<key>lastChapter</key>
-		<string>//div[@class='zxzj']/p/a/text()</string>
-		<key>intro</key>
-		<string>//ol[@class='ellipsis_2']/text()</string>
-		<key>coverUrl</key>
+		<key>ruleSearchCover</key>
 		<string>//a[@class='imgbox']/img/@data-src</string>
-		<key>bookUrl</key>
+		<key>ruleSearchUrl</key>
 		<string>//h3/a[1]/@href</string>
-	</dict>
-	<key>ruleBookInfo</key>
-	<dict>
-		<key>name</key>
+		<key>ruleBookName</key>
 		<string>//div[@class='booknav2']/h1/a/text()</string>
-		<key>author</key>
+		<key>ruleBookAuthor</key>
 		<string>//div[@class='booknav2']/p[1]/a/text()</string>
-		<key>kind</key>
-		<string>//div[@class='booknav2']/p[2]/a/text()</string>
-		<key>lastChapter</key>
-		<string>//div[@class='qustime']/ul/li[1]/a/text()</string>
-		<key>intro</key>
+		<key>ruleBookIntro</key>
 		<string>//div[@class='navtxt']/p/text()</string>
-		<key>coverUrl</key>
+		<key>ruleBookCover</key>
 		<string>//div[@class='bookimg2']/img/@src</string>
-		<key>tocUrl</key>
-		<string>//a[@class='more-btn']/@href</string>
-	</dict>
-	<key>ruleToc</key>
-	<dict>
-		<key>chapterList</key>
+		<key>ruleChapterList</key>
 		<string>//div[@id='catalog']/ul/li/a</string>
-		<key>chapterName</key>
+		<key>ruleChapterName</key>
 		<string>//text()</string>
-		<key>chapterUrl</key>
+		<key>ruleChapterUrl</key>
 		<string>//@href</string>
-	</dict>
-	<key>ruleContent</key>
-	<dict>
-		<key>content</key>
+		<key>ruleContent</key>
 		<string>//div[@class='txtnav']/text()</string>
-		<key>replaceRegex</key>
-		<string>##(69书吧|www\.69shuba\.com|最新章节|本章完).*##</string>
 	</dict>
-</dict>
+</array>
 </plist>

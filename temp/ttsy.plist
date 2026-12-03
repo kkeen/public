@@ -122,7 +122,39 @@
 					</dict>
 					<dict>
 						<key>postKey</key>
-						<string>Content-Type</key>
+						<string>Host</string>
+						<key>postLocation</key>
+						<string>header</string>
+						<key>postValue</key>
+						<string>www.69shuba.com</string>
+					</dict>
+					<dict>
+						<key>postKey</key>
+						<string>Accept</string>
+						<key>postLocation</key>
+						<string>header</string>
+						<key>postValue</key>
+						<string>text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</string>
+					</dict>
+					<dict>
+						<key>postKey</key>
+						<string>Accept-Encoding</string>
+						<key>postLocation</key>
+						<string>header</string>
+						<key>postValue</key>
+						<string>gzip, deflate</string>
+					</dict>
+					<dict>
+						<key>postKey</key>
+						<string>Accept-Language</string>
+						<key>postLocation</key>
+						<string>header</string>
+						<key>postValue</key>
+						<string>zh-cn</string>
+					</dict>
+					<dict>
+						<key>postKey</key>
+						<string>Content-Type</string>
 						<key>postLocation</key>
 						<string>header</string>
 						<key>postValue</key>
@@ -130,15 +162,23 @@
 					</dict>
 					<dict>
 						<key>postKey</key>
-						<string>User-Agent</key>
+						<string>User-Agent</string>
 						<key>postLocation</key>
 						<string>header</string>
 						<key>postValue</key>
-						<string>Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1</string>
+						<string>Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.3 Safari/605.1.15</string>
 					</dict>
 					<dict>
 						<key>postKey</key>
-						<string>Referer</key>
+						<string>Connection</string>
+						<key>postLocation</key>
+						<string>header</string>
+						<key>postValue</key>
+						<string>keep-alive</string>
+					</dict>
+					<dict>
+						<key>postKey</key>
+						<string>Referer</string>
 						<key>postLocation</key>
 						<string>header</string>
 						<key>postValue</key>
@@ -148,7 +188,7 @@
 				<key>search_URL_Unicode</key>
 				<string>2</string>
 				<key>search_again_parser</key>
-				<false/>
+				<true/>
 				<key>search_dataGBKtoUTF8</key>
 				<string>1</string>
 				<key>search_listDivision</key>

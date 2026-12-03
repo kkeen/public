@@ -101,9 +101,9 @@
 				<key>checkKeyWord</key>
 				<string></string>
 				<key>searchFirstPageUrl</key>
-				<string>https://69shuba.tw/search</string>
+				<string>https://69shuba.tw/search/</string>
 				<key>searchNextPageUrl</key>
-				<string></string>
+				<string>https://69shuba.tw/search/pageNumber?searchkey=@@@</string>
 				<key>searchPageRequestType</key>
 				<string>1</string>
 				<key>searchPostValueAndKey</key>
@@ -123,6 +123,14 @@
 						<string>body</string>
 						<key>postValue</key>
 						<string>all</string>
+					</dict>
+					<dict>
+						<key>postKey</key>
+						<string>t_btnsearch</string>
+						<key>postLocation</key>
+						<string>body</string>
+						<key>postValue</key>
+						<string></string>
 					</dict>
 					<dict>
 						<key>postKey</key>
@@ -192,17 +200,17 @@
 				<key>search_URL_Unicode</key>
 				<string>1</string>
 				<key>search_again_parser</key>
-				<true/>
+				<false/>
 				<key>search_dataGBKtoUTF8</key>
 				<string>0</string>
 				<key>search_listDivision</key>
-				<string>.//div[@class='newbox']/ul/li</string>
+				<string>.//table[@class='list-item']</string>
 				<key>search_list_Xpath</key>
 				<string>1</string>
 				<key>search_parser</key>
 				<dict>
 					<key>search_author</key>
-					<string>.//div[@class='labelbox']/label[1]</string>
+					<string>.//p[@class='fs12 gray']/span[1]</string>
 					<key>search_author_intercept_end</key>
 					<string></string>
 					<key>search_author_intercept_start</key>
@@ -210,23 +218,25 @@
 					<key>search_author_need_newline</key>
 					<true/>
 					<key>search_author_replace</key>
-					<array/>
+					<array>
+						<string>作者:</string>
+					</array>
 					<key>search_bookname</key>
-					<string>.//h3/a[1]</string>
+					<string>.//div[@class='article']/a[1]</string>
 					<key>search_bookname_need_newline</key>
 					<true/>
 					<key>search_bookname_replace</key>
 					<array/>
 					<key>search_cover</key>
-					<string>.//a[@class='imgbox']/img/@data-src</string>
+					<string>.//td[1]/a/img/@src</string>
 					<key>search_coveraddString</key>
-					<string></string>
+					<string>https:</string>
 					<key>search_coverendString</key>
 					<string></string>
 					<key>search_desc</key>
-					<string>.//ol[@class='ellipsis_2']</string>
+					<string>.//div[@class='article']/a[2]/span</string>
 					<key>search_detailUrl</key>
-					<string>.//h3/a[1]/@href</string>
+					<string>.//div[@class='article']/a[1]/@href</string>
 					<key>search_detailUrl_Inter_End_index_str</key>
 					<string></string>
 					<key>search_detailUrl_Inter_Start_index_str</key>
@@ -244,7 +254,7 @@
 					<key>search_detailUrlendString</key>
 					<string></string>
 					<key>search_infoUrl</key>
-					<string>.//h3/a[1]/@href</string>
+					<string>.//div[@class='article']/a[1]/@href</string>
 					<key>search_infoUrladdString</key>
 					<string>https://69shuba.tw</string>
 					<key>search_infoUrlendString</key>
@@ -264,11 +274,11 @@
 			<key>serverName</key>
 			<string>69书吧TW</string>
 			<key>serverOnlyID</key>
-			<string>69890</string>
+			<string>69891</string>
 			<key>serverPathStyle</key>
 			<string>xml</string>
 			<key>serverQuanZhong</key>
-			<string>950</string>
+			<string>960</string>
 			<key>serverSmallVersion</key>
 			<string></string>
 		</dict>

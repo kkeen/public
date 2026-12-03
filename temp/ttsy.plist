@@ -22,7 +22,7 @@
 				<key>detail_img_cover</key>
 				<string>.//div[@class='bookimg2']/img/@src</string>
 				<key>detail_muLuUrladdString</key>
-				<string></string>
+				<string>https://69shuba.tw</string>
 				<key>detail_muLuUrlendString</key>
 				<string></string>
 				<key>detail_muLu_Url</key>
@@ -40,7 +40,7 @@
 				<key>mulu_url</key>
 				<string>.//a/@href</string>
 				<key>mulu_url_addString</key>
-				<string></string>
+				<string>https://69shuba.tw</string>
 				<key>mulu_url_fenge_ids</key>
 				<string></string>
 				<key>mulu_url_fenge_ids_index_num</key>
@@ -87,7 +87,7 @@
 						<string>=@=</string>
 					</dict>
 					<dict>
-						<key>www.69shuba.tw</key>
+						<key>69shuba.tw</key>
 						<string>=@=</string>
 					</dict>
 					<dict>
@@ -101,7 +101,7 @@
 				<key>checkKeyWord</key>
 				<string></string>
 				<key>searchFirstPageUrl</key>
-				<string>https://www.69shuba.tw/modules/article/search.php</string>
+				<string>https://69shuba.tw/search</string>
 				<key>searchNextPageUrl</key>
 				<string></string>
 				<key>searchPageRequestType</key>
@@ -130,7 +130,7 @@
 						<key>postLocation</key>
 						<string>header</string>
 						<key>postValue</key>
-						<string>www.69shuba.tw</string>
+						<string>69shuba.tw</string>
 					</dict>
 					<dict>
 						<key>postKey</key>
@@ -186,11 +186,11 @@
 						<key>postLocation</key>
 						<string>header</string>
 						<key>postValue</key>
-						<string>https://www.69shuba.tw/</string>
+						<string>https://69shuba.tw/</string>
 					</dict>
 				</array>
 				<key>search_URL_Unicode</key>
-				<string>0</string>
+				<string>1</string>
 				<key>search_again_parser</key>
 				<true/>
 				<key>search_dataGBKtoUTF8</key>
@@ -240,13 +240,13 @@
 					<key>search_detailUrl_replace</key>
 					<array/>
 					<key>search_detailUrladdString</key>
-					<string></string>
+					<string>https://69shuba.tw</string>
 					<key>search_detailUrlendString</key>
 					<string></string>
 					<key>search_infoUrl</key>
 					<string>.//h3/a[1]/@href</string>
 					<key>search_infoUrladdString</key>
-					<string></string>
+					<string>https://69shuba.tw</string>
 					<key>search_infoUrlendString</key>
 					<string></string>
 				</dict>
@@ -256,7 +256,7 @@
 			<key>serverCover</key>
 			<string></string>
 			<key>serverHostURL</key>
-			<string>https://www.69shuba.tw</string>
+			<string>https://69shuba.tw</string>
 			<key>serverInfo</key>
 			<string></string>
 			<key>serverIsEndble</key>
@@ -264,11 +264,11 @@
 			<key>serverName</key>
 			<string>69书吧TW</string>
 			<key>serverOnlyID</key>
-			<string>69889</string>
+			<string>69890</string>
 			<key>serverPathStyle</key>
 			<string>xml</string>
 			<key>serverQuanZhong</key>
-			<string>920</string>
+			<string>950</string>
 			<key>serverSmallVersion</key>
 			<string></string>
 		</dict>

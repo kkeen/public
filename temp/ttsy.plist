@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bookSourceUrl</key>
+	<string>https://www.69shuba.com</string>
+	<key>bookSourceName</key>
+	<string>69书吧</string>
+	<key>bookSourceGroup</key>
+	<string>69书吧</string>
+	<key>bookSourceType</key>
+	<integer>0</integer>
+	<key>enabled</key>
+	<true/>
+	<key>enabledExplore</key>
+	<true/>
+	<key>enabledCookieJar</key>
+	<true/>
+	<key>concurrentRate</key>
+	<string>1000</string>
+	<key>header</key>
+	<string>{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36"}</string>
+	<key>bookSourceComment</key>
+	<string>针对www.69shuba.com域名配置。该网站可能屏蔽国内IP，如无法访问，可能需要使用代理。搜索功能可能受Cloudflare保护限制，建议优先使用“发现”页浏览或通过浏览器搜索后复制详情页链接。</string>
+	<key>lastUpdateTime</key>
+	<integer>1733193600000</integer>
+	<key>respondTime</key>
+	<integer>3000</integer>
+	<key>weight</key>
+	<integer>0</integer>
+	<key>customOrder</key>
+	<integer>0</integer>
+	<key>searchUrl</key>
+	<string>https://www.69shuba.com/modules/article/search.php,{"charset": "gbk", "method": "POST", "body": "searchkey={{key}}&searchtype=all"}</string>
+	<key>exploreUrl</key>
+	<string>全部分类::/blist/class/0/{{page}}.htm
+玄幻魔法::/blist/class/1/{{page}}.htm
+修真武侠::/blist/class/2/{{page}}.htm
+言情小说::/blist/class/3/{{page}}.htm
+历史军事::/blist/class/4/{{page}}.htm
+游戏竞技::/blist/class/5/{{page}}.htm
+科幻空间::/blist/class/6/{{page}}.htm
+悬疑惊悚::/blist/class/7/{{page}}.htm
+同人小说::/blist/class/8/{{page}}.htm
+都市小说::/blist/class/9/{{page}}.htm
+官场职场::/blist/class/10/{{page}}.htm
+穿越时空::/blist/class/11/{{page}}.htm
+青春校园::/blist/class/12/{{page}}.htm
+完本-全部分类::/blist/full/0/{{page}}.htm
+完本-玄幻魔法::/blist/full/1/{{page}}.htm
+完本-修真武侠::/blist/full/2/{{page}}.htm
+完本-言情小说::/blist/full/3/{{page}}.htm
+完本-历史军事::/blist/full/4/{{page}}.htm
+完本-游戏竞技::/blist/full/5/{{page}}.htm
+完本-科幻空间::/blist/full/6/{{page}}.htm
+完本-悬疑惊悚::/blist/full/7/{{page}}.htm
+完本-同人小说::/blist/full/8/{{page}}.htm
+完本-都市小说::/blist/full/9/{{page}}.htm
+完本-官场职场::/blist/full/10/{{page}}.htm
+完本-穿越时空::/blist/full/11/{{page}}.htm
+完本-青春校园::/blist/full/12/{{page}}.htm</string>
+	<key>ruleExplore</key>
+	<dict>
+		<key>bookList</key>
+		<string>class.newlistbox.0@tag.ul.0@tag.li</string>
+		<key>name</key>
+		<string>tag.h3.0@tag.a.0@text</string>
+		<key>author</key>
+		<string>tag.label.0@text</string>
+		<key>intro</key>
+		<string>class.ellipsis_2.0@text</string>
+		<key>kind</key>
+		<string>tag.label.1@text</string>
+		<key>bookUrl</key>
+		<string>tag.h3.0@tag.a.0@href</string>
+		<key>coverUrl</key>
+		<string>tag.h3.0@tag.a.0@href@js:if(result){d=result.match(/\/(\d+)\.htm$/);`${book.origin}/fengmian/${d.slice(0,-3)}/${d}/${d}s.jpg`}else{result}</string>
+	</dict>
+	<key>ruleBookInfo</key>
+	<dict>
+		<key>name</key>
+		<string>//meta[@property='og:novel:book_name']/@content</string>
+		<key>author</key>
+		<string>//meta[@property='og:novel:author']/@content</string>
+		<key>kind</key>
+		<string>//meta[@property='og:novel:category']/@content&&//meta[@property='og:novel:status']/@content</string>
+		<key>lastChapter</key>
+		<string>//meta[@property='og:novel:latest_chapter_name']/@content</string>
+		<key>intro</key>
+		<string>id.jianjie-popup.0@class.content.0@tag.p.0@html</string>
+		<key>coverUrl</key>
+		<string>class.bookimg2.0@tag.img.0@src</string>
+		<key>tocUrl</key>
+		<string>@js:baseUrl.replace('/txt','').replace('.htm','/')</string>
+		<key>wordCount</key>
+		<string>@css:.booknav2>p:nth-child(5)@text##(\|.+)</string>
+	</dict>
+	<key>ruleToc</key>
+	<dict>
+		<key>chapterList</key>
+		<string>-id.catalog@ul@li@a</string>
+		<key>chapterName</key>
+		<string>text</string>
+		<key>chapterUrl</key>
+		<string>href</string>
+	</dict>
+	<key>ruleContent</key>
+	<dict>
+		<key>content</key>
+		<string>class.txtnav@html</string>
+		<key>replaceRegex</key>
+		<string>##(^(.+\n){3})|(.*\(本章完\)$)</string>
+	</dict>
+</dict>
+</plist>
